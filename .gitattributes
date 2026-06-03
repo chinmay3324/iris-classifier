@@ -1,0 +1,6 @@
+* text=auto
+
+# Treat these as binary (no diffs, no line-ending changes)
+*.png binary
+*.joblib binary
+*.pkl binary
